@@ -4,7 +4,7 @@
 
 # Site
 title: 二进制学习笔记
-subtitle: ''
+subtitle: 'Charlie的博客'
 description: 记录 Pwn、CTF等网络安全学习过程，分享技术实践和问题分析。
 keywords:
 author: Charlie
@@ -43,7 +43,7 @@ render_drafts: false
 post_asset_folder: true
 #添加图片资源功能
 marked:
-  prependRoot: true
+  prependRoot: false
   postAsset: true
 
 relative_link: false
